@@ -1,18 +1,33 @@
-# Replace the example with your Sources. Ship every Source turned off.
 inputs:
-  vct_in_example:
-    type: file
-    description: Collects new lines from the example log.
+  vct_in_macos_battery:
+    type: exec
+    description: Collects battery charge, cycle count, and condition.
     disabled: true
     sendToRoutes: true
-    mode: manual
-    interval: 10
-    path: /var/log/example
-    filenames:
-      - "*.log"
-    tailOnly: true
+    pqEnabled: false
+    streamtags: []
+    command: /usr/sbin/system_profiler -json SPPowerDataType
+    scheduleType: interval
+    interval: 300
+    retries: 3
+    breakerRulesets:
+      - Cribl - Do Not Break Ruleset
     metadata:
-      - name: datatype
-        value: C.vars.vct_datatype_example
       - name: __packsource
-        value: "'vct-visicore-edge-example-io.example'"
+        value: C.vars._vct_packsource_macos_battery
+  vct_in_macos_thermal:
+    type: exec
+    description: Collects thermal conditions that affect CPU speed.
+    disabled: true
+    sendToRoutes: true
+    pqEnabled: false
+    streamtags: []
+    command: /usr/bin/pmset -g therm
+    scheduleType: interval
+    interval: 60
+    retries: 3
+    breakerRulesets:
+      - Cribl - Do Not Break Ruleset
+    metadata:
+      - name: __packsource
+        value: C.vars._vct_packsource_macos_thermal
