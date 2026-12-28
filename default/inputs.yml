@@ -14,7 +14,7 @@ inputs:
       - Cribl - Do Not Break Ruleset
     metadata:
       - name: __packsource
-        value: "'vct-visicore-edge-the-mac-pack-power-io.macos_battery'"
+        value: C.vars._vct_packsource_macos_battery
   vct_in_macos_thermal:
     type: exec
     description: Collects thermal conditions that affect CPU speed.
@@ -30,4 +30,4 @@ inputs:
       - Cribl - Do Not Break Ruleset
     metadata:
       - name: __packsource
-        value: "'vct-visicore-edge-the-mac-pack-power-io.macos_thermal'"
+        value: C.vars._vct_packsource_macos_thermal

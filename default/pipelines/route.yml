@@ -10,7 +10,7 @@ routes:
     description: "Thermal conditions that affect CPU speed"
     enableOutputExpression: false
     targetContext: group
-    filter: "__packsource=='vct-visicore-edge-the-mac-pack-power-io.macos_thermal'"
+    filter: __packsource==C.vars._vct_packsource_macos_thermal
     clones: []
     output: __group
   - id: vct_macos_battery
@@ -21,7 +21,7 @@ routes:
     description: Battery charge, cycle count and health
     enableOutputExpression: false
     targetContext: group
-    filter: "__packsource=='vct-visicore-edge-the-mac-pack-power-io.macos_battery'"
+    filter: __packsource==C.vars._vct_packsource_macos_battery
     clones: []
     output: __group
   - id: default

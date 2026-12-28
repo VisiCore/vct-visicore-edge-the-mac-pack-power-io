@@ -1,3 +1,13 @@
+_vct_packsource_macos_battery:
+  lib: custom
+  description: The __packsource of events from vct_in_macos_battery. Leave it as it is.
+  type: string
+  value: "'vct-visicore-edge-the-mac-pack-power-io.macos_battery'"
+_vct_packsource_macos_thermal:
+  lib: custom
+  description: The __packsource of events from vct_in_macos_thermal. Leave it as it is.
+  type: string
+  value: "'vct-visicore-edge-the-mac-pack-power-io.macos_thermal'"
 vct_enable_splunk_fields:
   lib: custom
   description: For Splunk only. Set to true to add sourcetype (copied from datatype) and index.
