@@ -43,9 +43,12 @@ system.
 
 ### If you use Splunk
 
-Set `vct_enable_splunk_fields` to `true` to add an `index` and a `sourcetype`.
-The `sourcetype` is the same as `__packsource`. The index is `os` by
+Set `vct_enable_splunk_fields` to `true` to add an `index`. It is `os` by
 default; change it with `vct_index_health`.
+
+This also sets the `sourcetype`, which is always the `datatype`. These events
+have no `datatype` by default. To set one, add a `datatype` field to
+the Source.
 
 ## Upgrades
 

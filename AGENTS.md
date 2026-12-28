@@ -14,3 +14,5 @@ Without a plugin, read <https://github.com/VisiCore/vct-cribl-pack-validator/tre
 
 Use `__packsource` where the VisiCore rules say `datatype`: in Sources, Routes,
 and the README. Set `datatype` only for data that has a real Splunk `sourcetype`.
+
+Set `sourcetype` only from `datatype`, never from `__packsource`.
