@@ -1,15 +1,10 @@
-vct_datatype_example:
-  lib: custom
-  description: The datatype of the example events. Change it to any name you like.
-  type: string
-  value: "'example:logs'"
 vct_enable_splunk_fields:
   lib: custom
-  description: For Splunk only. Set to true to add sourcetype (copied from datatype) and index.
+  description: For Splunk only. Set to true to add index and sourcetype.
   type: boolean
   value: "false"
-vct_index_example:
+vct_index_health:
   lib: custom
-  description: For Splunk only. The index for example events.
+  description: For Splunk only. The index for battery and thermal events.
   type: string
-  value: "'main'"
+  value: "'os'"
